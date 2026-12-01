@@ -801,6 +801,43 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateScrollEffects();
 
+
+
+  /* =====================================
+     19. WATER AMBIENCE CONTROL
+  ===================================== */
+
+  const waterAudio = document.getElementById("litex-water-audio");
+  const soundToggle = document.getElementById("sound-toggle");
+
+  if (waterAudio && soundToggle) {
+    waterAudio.volume = 0.16;
+
+    soundToggle.addEventListener("click", async () => {
+      if (waterAudio.paused) {
+        try {
+          await waterAudio.play();
+          soundToggle.classList.add("is-playing");
+          soundToggle.setAttribute("aria-pressed", "true");
+          soundToggle.setAttribute("aria-label", "Turn water ambience off");
+          soundToggle.title = "Water ambience: on";
+          soundToggle.querySelector(".sound-toggle-label").textContent = "Sound on";
+        } catch (error) {
+          soundToggle.querySelector(".sound-toggle-label").textContent = "Tap to retry";
+          console.warn("Water ambience could not be started:", error);
+        }
+      } else {
+        waterAudio.pause();
+        soundToggle.classList.remove("is-playing");
+        soundToggle.setAttribute("aria-pressed", "false");
+        soundToggle.setAttribute("aria-label", "Turn water ambience on");
+        soundToggle.title = "Water ambience: off";
+        soundToggle.querySelector(".sound-toggle-label").textContent = "Sound off";
+      }
+    });
+  }
+
+
   console.log("Litex experience initialized successfully.");
 
 });
