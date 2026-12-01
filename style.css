@@ -1641,127 +1641,286 @@ img {
 }
 
 
-/* =========================================
-   19. MIDNIGHT FUTURISM — ENVIRONMENT
-   ========================================= */
 
-   /* Main atmosphere */
+/* =========================================================
+   LITEX — SUNLIT COAST
+   Official presentable portfolio theme
+   Warm daylight, coastal teal, sand and soft sunlight
+========================================================= */
 
-   html,
-   body {
-     background: #050b18;
-     }
+:root {
+  --bg: #f4eee3;
+  --bg-soft: #fbf8f1;
+  --white: #fffdf8;
 
-     body {
-       color: #e5edf7;
-         position: relative;
-         }
+  --ink: #243943;
+  --muted: #65777a;
 
-         /* Persistent 3D water canvas */
+  --blue: #398c91;
+  --blue-dark: #245f68;
+  --blue-light: #c4ded8;
 
-         #water-canvas {
-           position: fixed;
-             inset: 0;
-               width: 100%;
-                 height: 100%;
-                   display: block;
-                     z-index: 0;
-                       pointer-events: none;
-                       }
+  --navy: #24434b;
+  --deep-blue: #285d65;
+  --steel: #78999a;
+  --silver: #e3e6df;
+  --ice: #f5f6ef;
+  --cyan: #8fcac2;
+  --champagne: #d5b47d;
 
-                       /* Keep website content above the water */
+  --glass: rgba(255, 253, 247, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.88);
+  --shadow: 0 24px 70px rgba(54, 76, 72, 0.13);
+}
 
-                       .hero,
-                       .section,
-                       .site-footer {
-                         position: relative;
-                           z-index: 1;
-                             background: transparent;
-                             }
+html,
+body {
+  background: #f4eee3;
+  color: var(--ink);
+}
 
-                             /* Midnight navigation */
+body {
+  background:
+    radial-gradient(ellipse at 78% 8%, rgba(244, 205, 137, 0.24), transparent 32%),
+    linear-gradient(180deg, #f8f3e9 0%, #edf2eb 52%, #f4eee3 100%);
+  color: var(--ink);
+}
 
-                             .site-header {
-                               background: rgba(5, 13, 29, 0.78);
-                                 border-bottom: 1px solid rgba(160, 195, 225, 0.12);
-                                   backdrop-filter: blur(18px);
-                                     -webkit-backdrop-filter: blur(18px);
-                                     }
+::selection {
+  background: #b8d9d0;
+  color: #1e4850;
+}
 
-                                     /* Remove the old opaque landscape backgrounds */
+.gradient-text {
+  background: linear-gradient(105deg, #26747b 0%, #62a9a1 52%, #c69b59 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 
-                                     .hero,
-                                     .hero-landscape,
-                                     .water-surface,
-                                     .site-footer {
-                                       background-color: transparent;
-                                       }
+.loader {
+  background: #f7f1e6;
+}
 
-                                       /* Maintain visibility of the interactive controls */
+.loader-logo span,
+.brand span {
+  color: #4c9a98;
+}
 
-                                       .assistant-widget,
-                                       .back-to-top {
-                                         position: fixed;
-                                         }
+.loader-content p {
+  color: #65777a;
+}
 
-                                         /* Mobile water canvas */
+.loader-line {
+  background: #d8e5dc;
+}
 
-                                         @media (max-width: 700px) {
-                                           #water-canvas {
-                                               opacity: 0.9;
-                                                 }
-                                                 }
-                                                 
+.loader-line span {
+  background: #4c9a98;
+}
 
+.site-header {
+  background: rgba(250, 247, 239, 0.78);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow: 0 8px 30px rgba(46, 71, 68, 0.045);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
 
-    
+.nav-links a {
+  color: #53696d;
+}
 
+.nav-links a:hover,
+.nav-links a.active {
+  color: #26747b;
+}
 
-/* =========================================
-   LITEX WATER AMBIENCE CONTROL
-========================================= */
-.sound-toggle {
+.hero,
+.section,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 50% 5%, rgba(246, 211, 157, 0.22), transparent 44%),
+    linear-gradient(180deg, rgba(249, 246, 237, 0.82), rgba(238, 244, 237, 0.56));
+}
+
+.hero h1 {
+  color: #203943;
+}
+
+.hero-description,
+.section-description {
+  color: #64777a;
+}
+
+.eyebrow {
+  color: #347d80;
+}
+
+.hero-disciplines span {
+  border-color: rgba(64, 133, 132, 0.2);
+  background: rgba(255, 253, 247, 0.72);
+  color: #42666a;
+}
+
+.hero-landscape {
+  background: linear-gradient(180deg, transparent, rgba(227, 236, 225, 0.16));
+}
+
+.section {
+  background: transparent;
+}
+
+.section:nth-of-type(even) {
+  background: rgba(255, 253, 247, 0.32);
+}
+
+.about-main,
+.about-highlight,
+.skill-card,
+.project-card,
+.experience-card,
+.education-card,
+.contact-panel,
+.prototype-modal-content,
+.assistant-panel {
+  background: rgba(255, 253, 248, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 55px rgba(51, 77, 72, 0.09);
+  color: var(--ink);
+}
+
+.about-main p,
+.about-highlight p,
+.project-info p,
+.skill-card p,
+.experience-card p,
+.education-card p,
+.contact-details p {
+  color: #64777a;
+}
+
+.section-heading h2,
+.about-main h3,
+.about-highlight h3,
+.project-info h3,
+.skill-card h3,
+.contact-panel h2 {
+  color: #263f47;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.project-visual {
+  background: linear-gradient(135deg, #d9e8df, #b8d5ce 55%, #e8d5b5);
+}
+
+.project-tag,
+.skill-tag {
+  background: rgba(69, 143, 139, 0.11);
+  color: #2d7779;
+}
+
+.primary-button,
+.btn-primary,
+.contact-button {
+  background: linear-gradient(110deg, #347f83, #4f9e99);
+  color: #fffdf7;
+  border: 1px solid rgba(255,255,255,0.34);
+  box-shadow: 0 10px 26px rgba(48, 125, 126, 0.2);
+}
+
+.primary-button:hover,
+.btn-primary:hover,
+.contact-button:hover {
+  background: linear-gradient(110deg, #286d73, #438d89);
+}
+
+.secondary-button,
+.btn-secondary {
+  color: #2d7378;
+  border-color: rgba(51, 126, 128, 0.34);
+  background: rgba(255, 253, 248, 0.72);
+}
+
+.contact-panel {
+  background:
+    radial-gradient(circle at 85% 10%, rgba(238, 202, 139, 0.22), transparent 34%),
+    linear-gradient(130deg, #f9f5eb, #e4efE7);
+}
+
+.site-footer {
+  background: rgba(230, 238, 229, 0.78);
+  border-top: 1px solid rgba(78, 125, 119, 0.12);
+  color: #50686b;
+}
+
+.assistant-launcher {
+  background: linear-gradient(135deg, #347f83, #65aaa0);
+  box-shadow: 0 12px 32px rgba(48, 125, 126, 0.24);
+}
+
+.assistant-panel {
+  background: rgba(255, 253, 248, 0.97);
+}
+
+.assistant-header {
+  background: linear-gradient(110deg, #2e7479, #4c9992);
+  color: white;
+}
+
+.assistant-messages,
+.assistant-input-area {
+  background: #fbf8f1;
+}
+
+.assistant-message.bot {
+  background: #e8f1e9;
+  color: #29494c;
+}
+
+.assistant-message.user {
+  background: #347f83;
+  color: white;
+}
+
+.back-to-top {
+  background: #347f83;
+  color: white;
+  box-shadow: 0 8px 24px rgba(48, 125, 126, 0.2);
+}
+
+/* The water remains behind the page as a bright coastal visual. */
+#water-canvas {
   position: fixed;
-  z-index: 1900;
-  left: 22px;
-  bottom: 22px;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  min-height: 42px;
-  padding: 0 15px;
-  border: 1px solid rgba(117, 203, 255, 0.38);
-  border-radius: 999px;
-  background: rgba(5, 17, 35, 0.76);
-  color: #d9efff;
-  font: inherit;
-  font-size: 12px;
-  letter-spacing: 0.03em;
-  cursor: pointer;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: 0 5px 24px rgba(0, 0, 0, 0.2);
-  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.9;
 }
-.sound-toggle:hover {
-  transform: translateY(-2px);
-  border-color: rgba(117, 203, 255, 0.75);
-  background: rgba(8, 31, 57, 0.92);
+
+.hero,
+.section,
+.site-footer {
+  background-color: transparent;
 }
-.sound-toggle-icon {
-  color: #75cbff;
-  font-size: 17px;
-  line-height: 1;
-}
-.sound-toggle.is-playing .sound-toggle-icon {
-  text-shadow: 0 0 12px rgba(87, 195, 255, 0.9);
-}
-@media (max-width: 600px) {
-  .sound-toggle {
-    left: 12px;
-    bottom: 14px;
-    min-height: 38px;
-    padding: 0 12px;
-    font-size: 11px;
+
+@media (max-width: 700px) {
+  #water-canvas {
+    opacity: 0.78;
+  }
+
+  .site-header {
+    background: rgba(250, 247, 239, 0.88);
   }
 }

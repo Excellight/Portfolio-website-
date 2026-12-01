@@ -1,46 +1,13 @@
-Litex — Excellence Odimegwu's Interactive Portfolio
+# Litex — Sunny Coast Restore
 
-Litex is an immersive 3D portfolio designed to present my work, projects, skills, and creative interests through an interactive universe.
+This restore package returns the public portfolio to the Sunlit Coast theme.
 
-Rather than using a traditional portfolio layout, Litex explores a different way of telling my professional story. Each world represents an idea, an area of interest, or a project.
+## Replace these two files in the existing website repository
+- `style.css`
+- `water.js`
 
-About the Project
+Keep `index.html` and `app.js` unchanged. Keep a backup of the current versions before replacing them.
 
-Litex brings together my interests in:
+The CSS retains the original layout and responsive rules, removes the Midnight Futurism override, and applies a warm sand / coastal teal / sunlight palette. The water shader uses teal water with warm golden reflections.
 
-- Artificial Intelligence
-- Cybersecurity
-- Product Design
-- Web Development
-- Creative Technology
-
-The experience is built with Three.js, vanilla JavaScript, HTML, and CSS.
-
-Features
-
-- Interactive 3D universe and animated starfield
-- Immersive project environments
-- Interactive navigation between different worlds
-- Project information panels
-- Litex assistant prototype
-
-Technologies
-
-- HTML
-- CSS
-- JavaScript
-- Three.js
-
-Live Portfolio
-
-[Portfolio link coming soon]
-
-Connect With Me
-
-- Email: excellence.odimegwu@gmail.com 
-- LinkedIn: https://www.linkedin.com/in/excellence-udochukwu-odimegwu-8ab9153a2
-- GitHub: https://github.com/Excellight
-
----
-
-Every star tells a story. Every world holds an idea.
+The separate Arrival Hall prototype is not included and is not affected.

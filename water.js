@@ -1,7 +1,7 @@
 
 /* =========================================
    LITEX — 3D WATER ENGINE
-      Midnight Futurism
+      Sunlit Coast
       ========================================= */
 
       import * as THREE from
@@ -109,9 +109,9 @@
 
                                                                                                                                                                                                                                                                                                                                                                                             void main() {
 
-                                                                                                                                                                                                                                                                                                                                                                                                    vec3 deepBlue = vec3(0.008, 0.025, 0.075);
-                                                                                                                                                                                                                                                                                                                                                                                                            vec3 oceanBlue = vec3(0.015, 0.09, 0.19);
-                                                                                                                                                                                                                                                                                                                                                                                                                    vec3 silverBlue = vec3(0.20, 0.48, 0.62);
+                                                                                                                                                                                                                                                                                                                                                                                                    vec3 deepBlue = vec3(0.035, 0.18, 0.20);
+                                                                                                                                                                                                                                                                                                                                                                                                            vec3 oceanBlue = vec3(0.12, 0.43, 0.42);
+                                                                                                                                                                                                                                                                                                                                                                                                                    vec3 silverBlue = vec3(0.88, 0.72, 0.48);
 
                                                                                                                                                                                                                                                                                                                                                                                                                             float depth = smoothstep(
                                                                                                                                                                                                                                                                                                                                                                                                                                       0.0, 1.0, vUv.y
