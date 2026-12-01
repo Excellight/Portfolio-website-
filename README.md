@@ -1,46 +1,40 @@
-Litex — Excellence Odimegwu's Interactive Portfolio
+# Litex Arrival Hall — Prototype 01
 
-Litex is an immersive 3D portfolio designed to present my work, projects, skills, and creative interests through an interactive universe.
+A standalone Three.js prototype for the first interactive Litex environment.
 
-Rather than using a traditional portfolio layout, Litex explores a different way of telling my professional story. Each world represents an idea, an area of interest, or a project.
+## Folder structure
 
-About the Project
+```text
+arrival-hall-prototype/
+├── index.html
+├── README.md
+└── src/
+    ├── main.js
+    └── styles.css
+```
 
-Litex brings together my interests in:
+## Preview
 
-- Artificial Intelligence
-- Cybersecurity
-- Product Design
-- Web Development
-- Creative Technology
+This project uses native JavaScript modules and an import map that loads Three.js from jsDelivr. It must be served over HTTP(S), not opened as a `file://` page.
 
-The experience is built with Three.js, vanilla JavaScript, HTML, and CSS.
+For GitHub Pages, upload the contents of this folder into a folder named `arrival-hall-prototype` in the portfolio repository. The preview URL will be:
 
-Features
+`https://excellight.github.io/Portfolio-website-/arrival-hall-prototype/`
 
-- Interactive 3D universe and animated starfield
-- Immersive project environments
-- Interactive navigation between different worlds
-- Project information panels
-- Litex assistant prototype
+If GitHub Pages is configured to publish the repository root, the `index.html` in this folder is the entry point for that URL.
 
-Technologies
+## Controls
 
-- HTML
-- CSS
-- JavaScript
-- Three.js
+- Drag to look around.
+- Pinch to zoom on touchscreens.
+- Use Reset View to return to the initial camera.
 
-Live Portfolio
+These are temporary inspection controls for the prototype. The game-style mobile joystick and walking/collision system are a later milestone.
 
-[Portfolio link coming soon]
+## Current scope
 
-Connect With Me
+Included: hall architecture, panoramic procedural space window, metallic floor and lighting, two portal structures, central physical doorway and the start of the corridor.
 
-- Email: excellence.odimegwu@gmail.com 
-- LinkedIn: https://www.linkedin.com/in/excellence-udochukwu-odimegwu-8ab9153a2
-- GitHub: https://github.com/Excellight
+Not included yet: robot guide, animated portal tunnel transitions, cinematic exterior approach/docking sequence, joystick walking, collision boundaries, and live destination links.
 
----
-
-Every star tells a story. Every world holds an idea.
+The panoramic stars/planet/galaxy artwork is procedurally generated in code so no separate image asset is required.
