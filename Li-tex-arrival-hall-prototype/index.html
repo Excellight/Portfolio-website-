@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050b18" />
+  <title>Litex — Arrival Hall Prototype</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="experience">
+    <div id="scene" aria-label="Interactive 3D preview of the Litex arrival hall"></div>
+    <div class="topbar">
+      <div class="brand">LITEX <span>ARRIVAL HALL · PROTOTYPE 01</span></div>
+      <div class="top-note">A universe of ideas</div>
+    </div>
+    <section class="intro" aria-live="polite">
+      <p class="eyebrow">WELCOME ABOARD</p>
+      <h1>Every star tells a story.</h1>
+      <p class="subline">Every world holds an idea. Let's build it.</p>
+    </section>
+    <div class="destination destination-left">
+      <span class="destination-index">01 / DESTINATION</span>
+      <strong>QUICK ACCESS</strong>
+      <small>Projects · Skills · Experience</small>
+    </div>
+    <div class="destination destination-centre">
+      <span class="destination-index">02 / DESTINATION</span>
+      <strong>ENTER THE LOBBY</strong>
+      <small>Explore, interact, discover</small>
+    </div>
+    <div class="destination destination-right">
+      <span class="destination-index">03 / DESTINATION</span>
+      <strong>EXPLORE THE UNIVERSE</strong>
+      <small>Galaxies · Worlds · Experiments</small>
+    </div>
+    <div class="bottom-hint"><span class="hint-dot"></span> DRAG TO LOOK AROUND <span class="hint-divider">·</span> PINCH TO ZOOM</div>
+    <button id="reset-view" type="button">RESET VIEW</button>
+    <div id="loading">INITIALISING ARRIVAL HALL<span class="loading-dots">...</span></div>
+    <noscript>This 3D prototype requires JavaScript to be enabled.</noscript>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
